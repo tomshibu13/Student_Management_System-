@@ -1,0 +1,161 @@
+/* Login.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-container,
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #111827,
+    #1e293b
+  );
+
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+.login-card,
+.register-card {
+  width: 100%;
+  max-width: 450px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 20px;
+
+  padding: 40px;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.login-card h1,
+.register-card h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.login-card p,
+.register-card p {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.login-card form,
+.register-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-card input,
+.register-card input {
+  width: 100%;
+  padding: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  color: white;
+
+  outline: none;
+
+  font-size: 15px;
+}
+
+.login-card input:focus,
+.register-card input:focus {
+  border-color: #6366f1;
+
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
+}
+
+.login-card input::placeholder,
+.register-card input::placeholder {
+  color: #94a3b8;
+}
+
+.login-card button,
+.register-card button {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.login-card button:hover,
+.register-card button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.4);
+}
+
+.auth-link {
+  margin-top: 20px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.auth-link a {
+  color: #818cf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link a:hover {
+  color: white;
+}
+
+.error-message {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #fecaca;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.success-message {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid #10b981;
+  color: #bbf7d0;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}

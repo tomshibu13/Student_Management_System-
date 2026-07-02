@@ -1,0 +1,225 @@
+.profile-container {
+  min-height: auto;
+  background: transparent;
+  color: var(--text-main);
+  padding: 0;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.profile-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+}
+
+.btn-back-nav {
+  padding: 8px 16px;
+  font-size: 13.5px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.btn-back-nav:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.profile-header-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 3fr 4fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.profile-sidebar-column,
+.profile-main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Glass card overrides */
+.profile-card,
+.documents-card,
+.grades-management-card,
+.attendance-management-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(var(--blur-amount));
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Sidebar Profile Info Card */
+.profile-card h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 26px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ffffff 30%, var(--primary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 12px;
+}
+
+.profile-meta-info p {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.profile-meta-info p:last-child {
+  border-bottom: none;
+}
+
+.profile-meta-info p strong {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.profile-meta-info p span {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+/* Documents / Document Viewer */
+.documents-card h2,
+.grades-management-card h2,
+.attendance-management-card h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  color: var(--text-main);
+}
+
+/* Grades list layout */
+.subject-grade-item {
+  transition: var(--transition-smooth);
+}
+
+.subject-grade-item:hover {
+  border-color: rgba(99, 102, 241, 0.15) !important;
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+/* View toggle buttons */
+.btn-toggle-view {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.btn-toggle-view.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+  box-shadow: 0 2px 8px var(--primary-glow);
+}
+
+/* Attendance list view att badges */
+.attendance-history-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.att-badge {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.att-badge.present {
+  background: rgba(16, 185, 129, 0.12);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.att-badge.absent {
+  background: rgba(239, 68, 68, 0.12);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.att-badge.late {
+  background: rgba(245, 158, 11, 0.12);
+  color: #fde047;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+/* Warnings */
+.attendance-warning-alert {
+  color: #ef4444;
+  font-size: 12px;
+  margin-top: 8px;
+  font-weight: 600;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Calendar styling details */
+.btn-cal-nav {
+  padding: 2px 8px;
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.btn-cal-nav:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Enrolment indicators */
+.status-enrolled {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.status-pending {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.status-completed {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+/* Responsive columns */
+@media (max-width: 900px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

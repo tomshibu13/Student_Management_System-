@@ -1,0 +1,230 @@
+.student-container {
+  min-height: auto;
+  background: transparent;
+  padding: 0;
+  color: var(--text-main);
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.student-header h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.search-box {
+  width: 320px;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  outline: none;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--text-main);
+  font-size: 14px;
+  transition: var(--transition-smooth);
+}
+
+.search-box:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 10px var(--primary-glow);
+}
+
+.search-box::placeholder {
+  color: var(--text-muted);
+}
+
+.student-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(var(--blur-amount));
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.student-form input,
+.student-form select {
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.15);
+  color: var(--text-main);
+  outline: none;
+  font-size: 14px;
+  transition: var(--transition-smooth);
+}
+
+.student-form input:focus,
+.student-form select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 10px var(--primary-glow);
+}
+
+.submit-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.submit-btn:hover {
+  background: var(--primary-hover);
+  box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+.student-table-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(var(--blur-amount));
+  border-radius: 16px;
+  overflow-x: auto;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.student-table thead {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.student-table th {
+  padding: 18px;
+  text-align: left;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.student-table td {
+  padding: 16px 18px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-light);
+  font-size: 13.5px;
+}
+
+.student-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.view-btn,
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: var(--transition-smooth);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.view-btn {
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid #10b981;
+  color: #6ee7b7;
+}
+
+.view-btn:hover {
+  background: #10b981;
+  color: white;
+}
+
+.edit-btn {
+  background: rgba(245, 158, 11, 0.2);
+  border: 1px solid #f59e0b;
+  color: #fde047;
+}
+
+.edit-btn:hover {
+  background: #f59e0b;
+  color: white;
+}
+
+.delete-btn {
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+}
+
+.delete-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: var(--text-muted);
+}
+
+.status-enrolled {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.status-pending {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.status-completed {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .student-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .student-container {
+    padding: 0;
+  }
+
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .view-btn,
+  .edit-btn,
+  .delete-btn {
+    margin-bottom: 5px;
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+}
